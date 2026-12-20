@@ -4,7 +4,16 @@ import { geometry, render, check } from '../render/chart.ts'
 import { difference, hypothetical } from '../render/compare.ts'
 
 const cache = new Map<string, Measurement>()
-async function score(data: Chart, styles: Styles, print: boolean) {
+export function clearMeasurements() {
+  cache.clear()
+}
+async function score(
+  data: Chart,
+  styles: Styles,
+  print: boolean,
+  signal?: AbortSignal,
+) {
+  signal?.throwIfAborted()
   const key = JSON.stringify([
     data,
     [...styles],
@@ -14,7 +23,16 @@ async function score(data: Chart, styles: Styles, print: boolean) {
   const hit = cache.get(key)
   if (hit) return hit
   await new Promise<void>((resolve) => setTimeout(resolve, 0))
-  const result = await measure(data, styles, print)
+  signal?.throwIfAborted()
+  const result = await measure(
+    data,
+    styles,
+    print,
+    undefined,
+    undefined,
+    signal,
+  )
+  signal?.throwIfAborted()
   if (cache.size >= 24) cache.clear()
   cache.set(key, result)
   return result
@@ -31,9 +49,10 @@ export async function select(
   print: boolean,
   target: number,
   strict: boolean,
+  signal?: AbortSignal,
 ) {
   const names = [...styles.keys()].sort()
-  const before = await score(data, styles, print)
+  const before = await score(data, styles, print, signal)
   const base = counts(before)
   const original = { title: 'Original', styles, m: before, changed: 0 }
   const trials = [original]
@@ -50,18 +69,15 @@ export async function select(
   const missing = names.some((n) => !before.rows.some((r) => r.truth === n))
   const pair = names
     .flatMap((a, i) =>
-      names
-        .slice(i + 1)
-        .map((b) => ({
-          a,
-          b,
-          errors: before.rows.filter(
-            (r) =>
-              (r.truth === a && r.raw === b) || (r.truth === b && r.raw === a),
-          ).length,
-          identical:
-            before.identical.includes(a) && before.identical.includes(b),
-        })),
+      names.slice(i + 1).map((b) => ({
+        a,
+        b,
+        errors: before.rows.filter(
+          (r) =>
+            (r.truth === a && r.raw === b) || (r.truth === b && r.raw === a),
+        ).length,
+        identical: before.identical.includes(a) && before.identical.includes(b),
+      })),
     )
     .sort(
       (a, b) =>
@@ -81,6 +97,7 @@ export async function select(
       ],
     ]
     for (const changes of options) {
+      signal?.throwIfAborted()
       const next = edit(styles, changes)
       const lines = geometry(data).lines
       if (
@@ -104,7 +121,7 @@ export async function select(
         continue
       const sheet = render(data, next, print)
       await check(data, sheet, styles, target, strict)
-      const m = await score(data, next, print)
+      const m = await score(data, next, print, signal)
       const trial = {
         title: changes.map(([n, d]) => n + ' dash ' + d).join(' + '),
         styles: next,

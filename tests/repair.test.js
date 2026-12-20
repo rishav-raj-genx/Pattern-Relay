@@ -33,24 +33,24 @@ test('built worksheet refreshes evidence and preserves original', async (t) => {
   t.after(() => browser.close())
   const page = await browser.newPage()
   await page.goto('http://127.0.0.1:' + server.address().port)
-  await page.getByText('Inspect stroke recognition').click()
+  await page.click('#mode')
+  await page.getByText('Inspect stroke evidence').click()
   const host = page.locator('#recognition')
   await host.getByText(/Selected · Cedar dash/).waitFor({ timeout: 5000 })
   assert.equal(await host.locator('img').count(), 3)
-  assert.equal(
-    await host
-      .locator('svg [data-series="Cedar"]')
-      .getAttribute('stroke-dasharray'),
-    '12 6',
-  )
-  assert.equal(
-    await page
-      .locator('#drawing [data-series="Cedar"]')
-      .getAttribute('stroke-dasharray'),
-    'none',
-  )
-  await page.click('#mode')
+  const line = page.locator('#drawing [data-series="Cedar"]')
+  const original = await line.getAttribute('d')
+  assert.equal(await line.getAttribute('stroke-dasharray'), 'none')
+  await page.click('#repair')
+  await host.getByText(/16\/16 correct/).waitFor({ timeout: 5000 })
+  assert.equal(await line.getAttribute('stroke-dasharray'), '12 6')
+  assert.equal(await line.getAttribute('d'), original)
+  await page.click('#repair')
+  assert.equal(await line.getAttribute('stroke-dasharray'), 'none')
+  assert.equal(await line.getAttribute('d'), original)
+  await page.selectOption('#sample', 'Control')
   await host.getByText('Keep original.').waitFor({ timeout: 5000 })
   await page.selectOption('#sample', 'Coincident')
-  await host.getByText(/Review needed/).waitFor({ timeout: 5000 })
+  await page.getByText(/Coincident lines hide/).waitFor({ timeout: 5000 })
+  assert.ok(await page.isDisabled('#repair'))
 })

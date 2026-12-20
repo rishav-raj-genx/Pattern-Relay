@@ -15,10 +15,10 @@ export function demonstrate(host: HTMLElement) {
       <label><input type="checkbox" id="dash"> Dash Maple</label></div>
     <h3></h3><div class="frame"><div class="image"></div><div class="cursor"></div></div>
     <label>Trace the crossing, weeks 3–4 <input type="range" min="0" max="100" value="50"></label>
-    <p>Original A · ${a.winners.join(', ')} in week ${a.first}<br>${labelB} · ${b.winners.join(', ')} in week ${b.first}</p>
-    <output></output><p class="counts"></p>
+    <output></output><p class="counts"></p><details><summary>Reveal teacher answers</summary><p>Original A · ${a.winners.join(', ')} in week ${a.first}<br>${labelB} · ${b.winners.join(', ')} in week ${b.first}</p>
+
     <strong>In which week did any group first reach 80?</strong>
-    <p>Original A gives week ${a.first}. ${labelB} gives week ${b.first}. Only the identity changes in this swap.</p>`
+    <p>Original A gives week ${a.first}. ${labelB} gives week ${b.first}. Only the identity changes in this swap.</p></details>`
   const mono = host.querySelector<HTMLInputElement>('#mono')!,
     dash = host.querySelector<HTMLInputElement>('#dash')!
   const cursor = host.querySelector<HTMLElement>('.cursor')!,
@@ -33,7 +33,7 @@ export function demonstrate(host: HTMLElement) {
       '%'
   }
   range.dispatchEvent(new Event('input'))
-  let showB = false,
+  let showB = true,
     version = 0
   function update() {
     const styles = palette(quiz, false, dash.checked)

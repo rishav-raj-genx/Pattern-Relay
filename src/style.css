@@ -26,7 +26,7 @@ footer,
 }
 header,
 footer {
-  padding: 20px 0;
+  padding: 12px 0;
 }
 header strong {
   font: bold 1.6rem Georgia;
@@ -61,7 +61,7 @@ article,
 aside {
   min-width: 0;
   background: white;
-  padding: clamp(16px, 3vw, 42px);
+  padding: clamp(14px, 2vw, 28px);
   border-radius: 10px;
   box-shadow: 0 3px 12px #1234320d;
   overflow-wrap: anywhere;
@@ -73,10 +73,10 @@ aside {
 h1,
 h2 {
   font:
-    bold clamp(1.7rem, 3vw, 2.65rem)/1.12 Georgia,
+    bold clamp(1.55rem, 2.5vw, 2.25rem)/1.12 Georgia,
     serif;
   letter-spacing: -0.03em;
-  margin: 12px 0 22px;
+  margin: 8px 0 14px;
 }
 h2 {
   font-size: 1.55rem;
@@ -96,7 +96,7 @@ input,
 textarea {
   font: inherit;
   color: inherit;
-  border: 1px solid #94aaa6;
+  border: 1px solid #748984;
   background: white;
   border-radius: 6px;
   padding: 7px 12px;
@@ -118,14 +118,14 @@ button:disabled {
   opacity: 0.5;
   cursor: default;
 }
-#choices button:last-child,
+#choices button:nth-child(3),
 #apply,
 #blink {
   background: #145c53;
   color: white;
   border-color: #145c53;
 }
-#choices button:last-child {
+#choices button:nth-child(3) {
   margin-left: auto;
 }
 #choices button {
@@ -133,7 +133,6 @@ button:disabled {
 }
 #drawing {
   margin: 10px auto;
-  max-width: 800px;
 }
 svg {
   display: block;
@@ -218,7 +217,94 @@ footer {
   header span {
     display: none;
   }
-  #choices button:last-child {
+  #choices button:nth-child(3) {
     margin-left: 0;
+  }
+}
+[hidden] {
+  display: none;
+}
+#mode,
+#repair:enabled,
+#apply {
+  background: #145c53;
+  color: white;
+}
+#result {
+  margin-top: 10px;
+  padding: 10px;
+  background: #edf6f2;
+  border: 0;
+  justify-content: space-between;
+}
+#finding {
+  flex: 1 1 200px;
+  font-size: 0.94rem;
+}
+input[type='checkbox'] {
+  width: auto;
+  accent-color: #145c53;
+}
+:focus-visible {
+  outline: 3px solid #803b00;
+  outline-offset: 3px;
+}
+#exports {
+  margin-top: 22px;
+  border-top: 1px solid #cedad6;
+  padding-top: 18px;
+}
+#exports p {
+  font-size: 0.9rem;
+}
+#exports button {
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+}
+#export-student {
+  background: #145c53;
+  color: white;
+}
+#alternate {
+  margin-bottom: 0;
+}
+caption {
+  text-align: left;
+  font-weight: 600;
+}
+#choices:empty {
+  display: none;
+}
+#recognition img {
+  vertical-align: middle;
+}
+@media (max-width: 540px) {
+  .bar {
+    gap: 6px;
+  }
+  #choices button {
+    padding: 8px 12px;
+  }
+  #drawing {
+    margin-inline: -12px;
+  }
+  aside {
+    padding: 16px;
+  }
+  #result button {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+  }
+}
+@media (max-width: 540px) {
+  .compact svg text:not([data-direct]) {
+    font-size: 26px;
+  }
+  .compact svg text[data-key] {
+    font-weight: 600;
   }
 }

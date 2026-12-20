@@ -60,8 +60,21 @@ function svg<K extends keyof SVGElementTagNameMap>(
   return node
 }
 
-export function render(data: Chart, styles: Styles, print: boolean) {
-  const g = geometry(data)
+export function render(
+  data: Chart,
+  styles: Styles,
+  print: boolean,
+  only?: string,
+) {
+  const layout = geometry(data)
+  const g = only
+    ? {
+        ...layout,
+        lines: layout.lines
+          .filter((line) => line.name === only)
+          .map((line) => ({ ...line, keyX: 36, keyY: 30 })),
+      }
+    : layout
   const root = svg('svg', {
     width,
     height,
@@ -72,15 +85,11 @@ export function render(data: Chart, styles: Styles, print: boolean) {
     fill: '#252525',
   })
   root.append(
-    svg(
-      'title',
-      {},
-      data.axis + ' · ' + data.series.map((s) => s.name).join(', '),
-    ),
+    svg('title', {}, data.axis + ' · ' + g.lines.map((s) => s.name).join(', ')),
     svg(
       'desc',
       {},
-      'Recorded values connected in increasing horizontal order. Exact numbers are in Inspect values & answer.',
+      'Recorded values connected in increasing horizontal order.',
     ),
     svg('rect', { width, height, fill: 'white' }),
   )
@@ -166,6 +175,43 @@ export function render(data: Chart, styles: Styles, print: boolean) {
           svg('circle', { cx: x, cy: y, r: 2, fill: pen(name).stroke }),
         )
   }
+  let last = 70
+  const ends = g.lines
+    .map(({ name, pixels }, i) => ({ name, index: i + 1, y: pixels.at(-1)!.y }))
+    .sort((a, b) => a.y - b.y)
+  for (const { name, index, y } of ends) {
+    if (!styles.get(name)?.direct) continue
+    last = Math.max(last + 22, y)
+    const text = name.length > 7 ? '#' + index : name
+    root.append(
+      svg('line', {
+        'data-direct': '',
+        x1: g.right + 3,
+        y1: y,
+        x2: 748,
+        y2: last,
+        stroke: '#333',
+      }),
+      svg(
+        'text',
+        { 'data-direct': '', x: 752, y: last + 5, 'font-size': 15 },
+        text,
+      ),
+    )
+    if (text !== name)
+      root.append(
+        svg(
+          'text',
+          {
+            'data-direct': '',
+            x: g.lines[index - 1].keyX - 32,
+            y: g.lines[index - 1].keyY + 5,
+            'font-size': 15,
+          },
+          text,
+        ),
+      )
+  }
   return root
 }
 
@@ -193,7 +239,7 @@ function snapshot(root: SVGSVGElement, threshold: number, strict: boolean) {
     view: root.getAttribute('viewBox'),
     axes: Array.from(
       root.querySelectorAll(
-        'line:not([stroke-dasharray]), path:not([data-series]), text:not([data-key])',
+        'line:not([stroke-dasharray],[data-direct]), path:not([data-series]), text:not([data-key],[data-direct])',
       ),
       (node) => node.outerHTML,
     ),

@@ -57,6 +57,7 @@ test('worksheet controls and evidence', async (t) => {
   await page.click('#check')
   assert.match(await page.textContent('#error'), /Point check failed/)
   await page.click('#reset')
+  await page.click('#mode')
   await page.click('#choices button:last-child')
   await page.waitForSelector('.counts:not(:empty)', { timeout: 4000 })
   const counts = await page.textContent('.counts')
@@ -66,8 +67,10 @@ test('worksheet controls and evidence', async (t) => {
     await page.textContent('#demo'),
     /Original A · Cedar in week 4.*Hypothetical · Maple in week 4/s,
   )
-  await page.click('#blink')
+  await page.click('#demo summary')
   assert.match(await page.textContent('#demo h3'), /Hypothetical/)
+  await page.click('#blink')
+  assert.equal(await page.textContent('#demo h3'), 'Original A')
   await page.check('#mono')
   assert.equal(await page.textContent('#grid'), original)
   await page.check('#dash')
@@ -104,6 +107,31 @@ test('worksheet controls and evidence', async (t) => {
   t.diagnostic(`legend changed ${legend}, ink changed ${ink}`)
   assert.ok(legend > 0 && ink > 0)
   assert.deepEqual(control, [4, 4, false])
+  await page.click('#repair')
+  await page.waitForSelector('#repair:enabled')
+  assert.match(await page.textContent('#finding'), /Cedar.*16\/16/)
+  assert.match(await line.getAttribute('data-values'), /\[4,81\]/)
+  const repaired = await page.innerHTML('#drawing')
+  await page.getByText('Adjust lines').click()
+  await page.selectOption('#pattern', '5 5')
+  await page.check('#direct')
+  await page.uncheck('#pins')
+  await page.waitForSelector('#recognition img', { state: 'attached' })
+  assert.match(
+    await page.textContent('#recognition'),
+    /Cedar dash 5 5, labelled.*18 points match/,
+  )
+  for (let i = 0; i < 3; i++) await page.click('#undo')
+  assert.equal(await page.innerHTML('#drawing'), repaired)
+  await page.click('#undo')
+  assert.equal(await line.getAttribute('stroke-dasharray'), 'none')
+  await page.selectOption('#sample', 'Coincident')
+  await page.selectOption('#pattern', '5 5')
+  await page.waitForFunction(
+    () => document.querySelector('#finding').textContent.includes('Unresolved'),
+    null,
+    { timeout: 4000 },
+  )
   await page.click('#reset')
   assert.equal(await page.textContent('#demo'), '')
   assert.equal(await page.textContent('#grid'), original)

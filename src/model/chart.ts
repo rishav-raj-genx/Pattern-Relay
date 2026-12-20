@@ -41,11 +41,15 @@ export async function measure(
   print: boolean,
   plan: Plan = validation,
   cutoff?: number,
+  signal?: AbortSignal,
 ) {
   const { lines } = geometry(data)
   const layers = new Map<number, HTMLCanvasElement>()
-  for (const scale of new Set(plan.map((p) => p.scale)))
+  for (const scale of new Set(plan.map((p) => p.scale))) {
+    signal?.throwIfAborted()
     layers.set(scale, await layer(render(data, styles, print), scale))
+  }
+  signal?.throwIfAborted()
   const keys = [...styles].map(([name, s]) => {
     const c = canvas()
     c.fillStyle = ink(s.color, print)
