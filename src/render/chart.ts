@@ -24,6 +24,7 @@ export function geometry(data: Chart) {
   const lines = data.series.map(({ name, points }, i) => ({
     name,
     points,
+    pixels: points.map(([a, b]) => ({ x: x(a), y: y(b) })),
     keyX: 36 + (i % 2) * 404,
     keyY: 30 + Math.floor(i / 2) * 34,
     d: points.map(([a, b], j) => (j ? 'L' : 'M') + x(a) + ' ' + y(b)).join(' '),
@@ -136,7 +137,19 @@ export function render(data: Chart, styles: Styles, print: boolean) {
       svg('line', { x1: x, x2: x + 60, y1: y, y2: y, ...pen(name) }),
       svg('text', { x: x + 74, y: y + 6, 'data-key': '' }, name),
     )
-  for (const { name, points, d } of [...g.lines].sort((a, b) =>
+  for (const { name, keyX, keyY } of g.lines)
+    if (styles.get(name)?.pins)
+      for (const dx of [0, 30, 60])
+        root.append(
+          svg('circle', {
+            cx: keyX + dx,
+            cy: keyY,
+            r: 2,
+            fill: pen(name).stroke,
+            'data-key-pin': '',
+          }),
+        )
+  for (const { name, points, d, pixels } of [...g.lines].sort((a, b) =>
     a.d < b.d ? -1 : a.d > b.d ? 1 : 0,
   )) {
     const path = svg('path', {
@@ -147,6 +160,11 @@ export function render(data: Chart, styles: Styles, print: boolean) {
     })
     path.append(svg('title', {}, name))
     root.append(path)
+    if (styles.get(name)?.pins)
+      for (const { x, y } of pixels)
+        root.append(
+          svg('circle', { cx: x, cy: y, r: 2, fill: pen(name).stroke }),
+        )
   }
   return root
 }
@@ -173,6 +191,12 @@ function snapshot(root: SVGSVGElement, threshold: number, strict: boolean) {
   const data = chart(root.querySelector('[data-axis]')!.textContent!, positions)
   return {
     view: root.getAttribute('viewBox'),
+    axes: Array.from(
+      root.querySelectorAll(
+        'line:not([stroke-dasharray]), path:not([data-series]), text:not([data-key])',
+      ),
+      (node) => node.outerHTML,
+    ),
     title: root.querySelector('title')?.textContent,
     count: paths.length,
     positions,

@@ -1,3 +1,5 @@
+import { select, recommendation } from './repair/select.ts'
+import { describe } from './model/view.ts'
 import { demonstrate } from './demo.ts'
 import { ink } from './render/ink.ts'
 import { palette } from './data/chart.ts'
@@ -97,6 +99,31 @@ function draw() {
   const styles = palette(data, label === 'Control')
   const sheet = render(data, styles, printMode)
   ui('drawing').replaceChildren(sheet)
+  const host = ui('recognition')
+  host.textContent = 'Sampling strokes…'
+  select(data, styles, printMode, threshold, strict)
+    .then((result) => {
+      if (sheet.isConnected) {
+        host.replaceChildren()
+        recommendation(host, result)
+        if (result.best.changed) {
+          const preview = render(data, result.best.styles, printMode)
+          preview.style.width = '100%'
+          preview.style.height = 'auto'
+          host.append(preview)
+        }
+        const heading = document.createElement('strong')
+        heading.textContent = 'Original stroke evidence'
+        host.append(heading)
+        describe(host, result.trials[0].m, [...styles.keys()])
+      }
+    })
+    .catch((e: unknown) => {
+      if (sheet.isConnected) {
+        host.textContent = 'Recognition unavailable. Use the values table.'
+        fail(e)
+      }
+    })
   ui('profile').textContent = printMode
     ? 'Photocopy · G8 simulation'
     : 'Colour original'

@@ -1,7 +1,7 @@
 export type Point = readonly [number, number]
 export type Series = Readonly<{ name: string; points: readonly Point[] }>
 export type Chart = Readonly<{ axis: string; series: readonly Series[] }>
-export type Stroke = Readonly<{ color: string; dash: string }>
+export type Stroke = Readonly<{ color: string; dash: string; pins?: boolean }>
 export type Styles = ReadonlyMap<string, Stroke>
 
 export function chart(axis: string, series: readonly Series[]): Chart {

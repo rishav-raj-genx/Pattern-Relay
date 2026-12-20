@@ -1,0 +1,2716 @@
+{
+  "seed": 41,
+  "plan": [
+    {
+      "x": 155,
+      "scale": 1.1,
+      "blur": 0.62,
+      "resize": 0.8,
+      "calibrate": false
+    },
+    {
+      "x": 206,
+      "scale": 1.5,
+      "blur": 0.4,
+      "resize": 0.95,
+      "calibrate": false
+    },
+    {
+      "x": 257,
+      "scale": 1.1,
+      "blur": 0.62,
+      "resize": 0.8,
+      "calibrate": false
+    },
+    {
+      "x": 308,
+      "scale": 1.5,
+      "blur": 0.4,
+      "resize": 0.95,
+      "calibrate": false
+    },
+    {
+      "x": 359,
+      "scale": 1.1,
+      "blur": 0.62,
+      "resize": 0.8,
+      "calibrate": false
+    },
+    {
+      "x": 410,
+      "scale": 1.5,
+      "blur": 0.4,
+      "resize": 0.95,
+      "calibrate": false
+    },
+    {
+      "x": 461,
+      "scale": 1.1,
+      "blur": 0.62,
+      "resize": 0.8,
+      "calibrate": false
+    },
+    {
+      "x": 512,
+      "scale": 1.5,
+      "blur": 0.4,
+      "resize": 0.95,
+      "calibrate": false
+    },
+    {
+      "x": 563,
+      "scale": 1.1,
+      "blur": 0.62,
+      "resize": 0.8,
+      "calibrate": false
+    },
+    {
+      "x": 614,
+      "scale": 1.5,
+      "blur": 0.4,
+      "resize": 0.95,
+      "calibrate": false
+    },
+    {
+      "x": 665,
+      "scale": 1.1,
+      "blur": 0.62,
+      "resize": 0.8,
+      "calibrate": false
+    }
+  ],
+  "results": [
+    {
+      "id": "Steep",
+      "policy": "original",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 11,
+      "excluded": 11,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "North",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Steep",
+      "policy": "palette",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 11,
+      "excluded": 11,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "North",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Steep",
+      "policy": "fixed",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 11,
+      "excluded": 11,
+      "changed": 2,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 16418,
+      "threshold": 8,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "North",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Steep",
+      "policy": "selective",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 11,
+      "excluded": 11,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": true,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "North",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "South",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "North",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Quiz",
+      "policy": "original",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 19,
+      "wrong": 0,
+      "abstained": 8,
+      "excluded": 14,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Quiz",
+      "policy": "palette",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 19,
+      "wrong": 0,
+      "abstained": 8,
+      "excluded": 14,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Cedar",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Maple",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Quiz",
+      "policy": "fixed",
+      "correct": 19,
+      "accepted": 19,
+      "eligible": 19,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 14,
+      "changed": 3,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4632,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 257,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 308,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Quiz",
+      "policy": "selective",
+      "correct": 19,
+      "accepted": 19,
+      "eligible": 19,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 14,
+      "changed": 1,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 3978,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 257,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 308,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "original",
+      "correct": 25,
+      "accepted": 25,
+      "eligible": 25,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 8,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 6194,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 410,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 461,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 512,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 563,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "palette",
+      "correct": 25,
+      "accepted": 25,
+      "eligible": 25,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 8,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 6194,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 410,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 461,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 512,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 563,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "fixed",
+      "correct": 25,
+      "accepted": 25,
+      "eligible": 25,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 8,
+      "changed": 3,
+      "falseChange": true,
+      "violation": null,
+      "pixels": 5577,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 410,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 461,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 512,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 563,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "selective",
+      "correct": 25,
+      "accepted": 25,
+      "eligible": 25,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 8,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 6194,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 155,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 206,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 410,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 461,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 512,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 563,
+          "truth": "Maple",
+          "prediction": "Maple"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Cedar",
+          "prediction": "Cedar"
+        }
+      ]
+    },
+    {
+      "id": "Coincident",
+      "policy": "original",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Coincident",
+      "policy": "palette",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Coincident",
+      "policy": "fixed",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 3,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Coincident",
+      "policy": "selective",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 11,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": true,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 206,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 257,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 308,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 359,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 410,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 461,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 512,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 563,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 614,
+          "truth": "Pine",
+          "prediction": "Pine"
+        },
+        {
+          "x": 665,
+          "truth": "Pine",
+          "prediction": "Pine"
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "original",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "West",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "palette",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 257,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 359,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 512,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 614,
+          "truth": "West",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "East",
+          "prediction": null
+        },
+        {
+          "x": 665,
+          "truth": "West",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "fixed",
+      "correct": 22,
+      "accepted": 22,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 2,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4685,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 155,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 206,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 206,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 257,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 257,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 308,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 308,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 359,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 359,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 410,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 410,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 461,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 461,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 512,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 512,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 563,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 563,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 614,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 614,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 665,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 665,
+          "truth": "West",
+          "prediction": "West"
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "selective",
+      "correct": 22,
+      "accepted": 22,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 1,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4070,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 155,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 206,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 206,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 257,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 257,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 308,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 308,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 359,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 359,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 410,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 410,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 461,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 461,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 512,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 512,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 563,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 563,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 614,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 614,
+          "truth": "West",
+          "prediction": "West"
+        },
+        {
+          "x": 665,
+          "truth": "East",
+          "prediction": "East"
+        },
+        {
+          "x": 665,
+          "truth": "West",
+          "prediction": "West"
+        }
+      ]
+    },
+    {
+      "id": "Transfer",
+      "policy": "original",
+      "correct": 10,
+      "accepted": 10,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 12,
+      "excluded": 11,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 206,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 257,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 359,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 410,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 461,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 512,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 563,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 614,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 665,
+          "truth": "Reef",
+          "prediction": "Reef"
+        }
+      ]
+    },
+    {
+      "id": "Transfer",
+      "policy": "palette",
+      "correct": 10,
+      "accepted": 10,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 12,
+      "excluded": 11,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 155,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 206,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 206,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 257,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 308,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 359,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 410,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 410,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 461,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 461,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 512,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 563,
+          "truth": "Delta",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "Bay",
+          "prediction": null
+        },
+        {
+          "x": 563,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 614,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 665,
+          "truth": "Reef",
+          "prediction": "Reef"
+        }
+      ]
+    },
+    {
+      "id": "Transfer",
+      "policy": "fixed",
+      "correct": 22,
+      "accepted": 22,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 11,
+      "changed": 3,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4506,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 155,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 155,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 206,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 206,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 206,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 257,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 308,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 308,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 308,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 359,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 410,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 410,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 410,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 461,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 461,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 512,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 563,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 563,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 563,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 614,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 665,
+          "truth": "Reef",
+          "prediction": "Reef"
+        }
+      ]
+    },
+    {
+      "id": "Transfer",
+      "policy": "selective",
+      "correct": 22,
+      "accepted": 22,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 11,
+      "changed": 1,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 3962,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 155,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 155,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 155,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 206,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 206,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 206,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 257,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 308,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 308,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 308,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 359,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 410,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 410,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 410,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 461,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 461,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 512,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 563,
+          "truth": "Delta",
+          "prediction": "Delta"
+        },
+        {
+          "x": 563,
+          "truth": "Bay",
+          "prediction": "Bay"
+        },
+        {
+          "x": 563,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 614,
+          "truth": "Reef",
+          "prediction": "Reef"
+        },
+        {
+          "x": 665,
+          "truth": "Reef",
+          "prediction": "Reef"
+        }
+      ]
+    }
+  ]
+}
