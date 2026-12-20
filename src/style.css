@@ -1,11 +1,224 @@
-body { margin: 0; background: #e1e8e5; color: #112f35; font: 1.1rem/1.5 system-ui, sans-serif }
-main { max-width: 44rem; margin: 5vh auto; padding: 4vw; background: #fffdf6; box-shadow: 0 12px 36px #173a3320 }
-header, footer { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; border-top: 2px solid; padding-top: 1rem }
-header { justify-content: space-between; font-weight: 750 }
-span { font: .8rem monospace; text-transform: uppercase; letter-spacing: .12em }
-svg { display: block; width: 100%; margin-top: 3rem; stroke: #006a63; stroke-width: 5; fill: none }
-path + path { stroke: #bb4524 }
-h1 { font: bold clamp(2rem,8vw,5rem)/1 Georgia, serif; letter-spacing: -.045em; margin: .4em 0 }
-p { max-width: 36ch; margin-bottom: 3rem }
-canvas { width: 54px }
-a { color: #00615b; text-underline-offset: .25em }
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #e6ece9;
+  color: #163438;
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+}
+header,
+main,
+footer {
+  width: min(94%, 1240px);
+  margin: auto;
+}
+header,
+footer,
+.bar,
+#choices {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+header,
+footer {
+  padding: 20px 0;
+}
+header strong {
+  font: bold 1.6rem Georgia;
+  letter-spacing: -0.04em;
+}
+header strong:before {
+  content: '≋';
+  background: #145c53;
+  color: white;
+  padding: 0 7px 3px;
+  margin-right: 10px;
+  border-radius: 7px;
+}
+header button {
+  margin-left: auto;
+}
+span,
+small,
+.counts {
+  font: 600 0.78rem/1.6 monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #446363;
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 24px;
+  align-items: start;
+}
+article,
+aside {
+  min-width: 0;
+  background: white;
+  padding: clamp(16px, 3vw, 42px);
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #1234320d;
+  overflow-wrap: anywhere;
+}
+aside {
+  padding: 24px;
+  background: #f9fbf8;
+}
+h1,
+h2 {
+  font:
+    bold clamp(1.7rem, 3vw, 2.65rem)/1.12 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  margin: 12px 0 22px;
+}
+h2 {
+  font-size: 1.55rem;
+  margin-top: 0;
+}
+.bar,
+#choices {
+  gap: 10px;
+}
+.bar {
+  border-top: 1px solid #cedad6;
+  padding: 14px 0 0;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #94aaa6;
+  background: white;
+  border-radius: 6px;
+  padding: 7px 12px;
+  max-width: 100%;
+  min-width: 0;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover:not(:disabled),
+summary:hover {
+  background: #d5eee8;
+  color: #123633;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+#choices button:last-child,
+#apply,
+#blink {
+  background: #145c53;
+  color: white;
+  border-color: #145c53;
+}
+#choices button:last-child {
+  margin-left: auto;
+}
+#choices button {
+  padding: 10px 20px;
+}
+#drawing {
+  margin: 10px auto;
+  max-width: 800px;
+}
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+aside label,
+details {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 0.93rem;
+}
+aside input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 6px;
+}
+textarea {
+  font: 14px/1.5 monospace;
+}
+details,
+#checks,
+#demo:not(:empty) {
+  border-top: 1px solid #cedad6;
+  padding-top: 16px;
+  margin-top: 18px;
+}
+#grid {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 6px;
+  text-align: right;
+  border-bottom: 1px solid #cedad6;
+}
+#proof {
+  font-size: 0.82rem;
+}
+#error {
+  color: #a12b19;
+}
+p:empty,
+section:empty {
+  display: none;
+}
+.frame {
+  position: relative;
+}
+.cursor {
+  position: absolute;
+  top: 21.74%;
+  bottom: 17.39%;
+  border-left: 2px dashed #8b5319;
+}
+input[type='range'] {
+  vertical-align: middle;
+  accent-color: #145c53;
+}
+output {
+  font: bold 1.45rem Georgia;
+}
+canvas {
+  width: 48px;
+}
+a {
+  color: #145c53;
+}
+footer {
+  font-size: 0.9rem;
+}
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  header span {
+    display: none;
+  }
+  #choices button:last-child {
+    margin-left: 0;
+  }
+}

@@ -1,25 +1,87 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Pattern Relay</title>
-  <link rel="stylesheet" href="./src/style.css">
-  <script type="module" src="./src/render/mark.js"></script>
-</head>
-<body>
-  <main>
-    <header>Pattern Relay <span>Print lab &nbsp; / &nbsp; 01</span></header>
-    <svg viewBox="0 0 600 124" aria-hidden="true">
-      <path d="M0 105 L160 64 L250 83 L420 16 L600 42"/>
-      <path stroke-dasharray="14 8" d="M0 35 L160 88 L250 44 L420 97 L600 12"/>
-    </svg>
-    <h1>Two answer keys.<br>One photocopy.</h1>
-    <p>When colour disappears, can students still tell which line is which?</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pattern Relay</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/render/mark.js"></script>
+  </head>
+  <body>
+    <script type="module" src="./app.js"></script>
+    <header>
+      <strong>Pattern Relay</strong
+      ><span>Mathematics &nbsp; / &nbsp; Reading graphs</span
+      ><button id="reset">Reset</button>
+    </header>
+    <main>
+      <article>
+        <small id="source"></small>
+        <h1 id="question"></h1>
+        <div class="bar">
+          <button id="mode">Show colour</button><span id="profile"></span>
+        </div>
+        <div id="drawing"></div>
+        <div id="choices"></div>
+        <p id="response" aria-live="polite"></p>
+        <section id="demo"></section>
+      </article>
+      <aside>
+        <h2>Teacher tools</h2>
+        <label
+          >Example
+          <select id="sample"></select
+        ></label>
+        <label
+          >Condition
+          <select id="rule">
+            <option>At or above</option>
+            <option>Strictly above</option>
+          </select></label
+        >
+        <label
+          >Threshold <input id="target" value="80" type="number" step="any"
+        /></label>
+        <details>
+          <summary>Inspect values &amp; answer</summary>
+          <div id="grid"></div>
+          <p id="key"></p>
+        </details>
+        <details id="editor">
+          <summary>Edit or import CSV</summary>
+          <p>
+            Use synthetic data only. Up to 100 KB, 3–40 rows, one increasing
+            numeric x column and 2–4 numeric series. Unique plain headers up to
+            24 characters. Stored in this tab until reset.
+          </p>
+          <a id="template" download="quiz.csv">Download template</a>
+          <input
+            type="file"
+            id="file"
+            accept=".csv,text/csv"
+            aria-label="Import CSV"
+          />
+          <textarea
+            id="csv"
+            rows="8"
+            aria-label="CSV values"
+            spellcheck="false"
+          ></textarea>
+          <button id="apply">Apply CSV</button>
+        </details>
+        <button id="undo">Undo change</button>
+        <p role="alert" id="error"></p>
+        <section id="checks">
+          <button id="check">Check the points</button>
+          <p id="proof" role="status"></p>
+        </section>
+      </aside>
+    </main>
     <footer>
       <canvas width="108" height="40" aria-hidden="true"></canvas>
-      <a href="./simulator/" target="_blank" rel="noopener">Open the original colour simulator ↗</a>
+      <a href="./simulator/" target="_blank" rel="noopener"
+        >Open the original colour simulator ↗</a
+      >
     </footer>
-  </main>
-</body>
+  </body>
 </html>
