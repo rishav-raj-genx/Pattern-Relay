@@ -8,5 +8,5 @@ that README belongs to the original project.
 
 December work begins after that revision. The offline shell, build and browser
 regression tests are new. The worksheet interface, exact answer calculation,
-learned stroke model and repair algorithm are planned December work and are
+learned stroke model and repair algorithm are December work and are
 absent from the inherited simulator. Its DOM script runs only on its own page.

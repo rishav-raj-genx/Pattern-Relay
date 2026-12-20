@@ -1,33 +1,41 @@
 # Pattern Relay
 
-Two answer keys. One photocopy.
+**Which group first reached 80 points?** Two colour originals give different answers. Their simulated photocopies can be identical.
 
-Explore the synthetic quiz worksheet or open the separate [original simulator](simulator/README.md).
-See [provenance](PROVENANCE.md) for the boundary between inherited and new work.
+![The Quiz worksheet with Cedar, Maple and Pine and local teacher tools](docs/sample.png)
 
-Use Node 24.24.0 LTS and pnpm 11.24.0. Set up once, then run locally.
+|Reused from the [MIT baseline](https://github.com/rishav-raj-genx/Color-Blindness-Simulator/tree/ec1ca8a9a111381b8d083fc0fc28f2eb2e7e08c1)|Built for Pattern Relay|
+|---|---|
+|Image upload, four colour simulations, side-by-side previews and PNG export, preserved in the [original simulator](simulator/README.md)|Structured CSV worksheets, two-original proof, numeric answer keys, learned stroke recognition, selective repairs, point verification and separate A4 outputs|
+
+## Start locally
+
+Tested on Apple M2, macOS 26.6.2, Node 24.19.0, pnpm 11.24.0 and Playwright Chromium 160.0.8195.19. No account, key or backend required.
 
 ```sh
+git clone https://github.com/rishav-raj-genx/Pattern-Relay.git
+cd Pattern-Relay
 pnpm install --frozen-lockfile
 pnpm exec playwright install chromium
 pnpm test
 pnpm dev
 ```
 
-Open http://127.0.0.1:43187/ and follow the simulator link in a second tab.
-Restart the preview after editing. `pnpm build` recreates the static dist/ directory.
-Only the browser tests need Playwright. Both pages use local assets.
+Open [Quiz](http://127.0.0.1:43187/). Restart the preview after changes. For a portable worksheet, run `pnpm build` and open **dist/Pattern-Relay.html** directly. It embeds the styles and model code. The separate legacy simulator is available in the local server version.
 
-Source modules are grouped under src/ by data, render, model and repair as
-each feature lands. Evaluation fixtures belong in tests/ outside the build.
+## Try it in one minute
 
-## Reproduce the ambiguity
+1. Preview photocopy. Choose a group, then Show the other original. Blink between originals and toggle Photocopy. Reveal teacher answers to see why the first week stays the same.
+2. Return to the worksheet. Inspect stroke evidence, choose Repair for print and Check the points. Compare the worksheet with the separate teacher key.
+3. Edit or import CSV. Change Cedar’s 81 to 79 and apply. Reveal the teacher answer for the week-five tie. Undo change. Try Coincident to see why a table is necessary.
 
-Choose Cedar or Maple, then blink between the originals. The hypothetical
-example swaps the two complete score sequences in a separate copy. Switch to
-Photocopy, then dash Maple to see how a non-colour cue changes the result.
-The cursor marks the interval between recorded weeks 3 and 4. Answers use
-only recorded values and compare JavaScript numbers without display rounding.
+The browser renders local chart swatches, fits a nearest-neighbour classifier to the legend, uses validation errors to select guarded styling changes and prints the verified chart. Only the recorded numbers determine the answer.
+
+[Model report, failure case, PDF crops and NASA lesson](docs/evaluation.md) · [Raw results](docs/heldout.json)
+
+After building, run `node scripts/verify-results.js` to check recorded counts. Reproduce with `node scripts/heldout.js dist/replay.json` and `node scripts/verify-results.js dist/replay.json`. The separate `pnpm evaluate` regenerates development results.
+
+## Interpretation
 
 G8 is a controlled simulation. Before drawing, each sRGB stroke and legend
 sample becomes an 8-bit grey using round((299R + 587G + 114B) / 1000).
@@ -38,9 +46,15 @@ match in this rendering, with no guarantee about physical printers or readers.
 
 Check the points compares the displayed SVG paths, identifiers, titles, raw
 pairs and threshold results against a fresh reference and shows a SHA-256
-digest of the saved data. Use localhost or HTTPS for Web Crypto.
+digest of the saved data. Use the standalone file, localhost or HTTPS for Web Crypto.
 
-Import only synthetic UTF-8 CSV. The first column holds increasing numeric x
+Import synthetic or public UTF-8 CSV without personal information. The first column holds increasing numeric x
 values. Edit a score and apply, undo once or reset. Custom data stays in
 memory. Only the fixed example offers the hypothetical swap. The other
 samples demonstrate distinct strokes, coincident lines and a different crossing.
+
+## Credits
+
+[Provenance](PROVENANCE.md) · [MIT license](LICENSE) · [Earlier project](https://github.com/rishav-raj-genx/Color-Blindness-Simulator)
+
+OpenAI Codex assisted implementation, testing and documentation. [Papa Parse](https://www.papaparse.com/) handles CSV, [TypeScript](https://www.typescriptlang.org/) and [esbuild](https://esbuild.github.io/) build the app, and [Playwright](https://playwright.dev/) drives browser checks. PyMuPDF and FFmpeg produced the PDF crops. Design references include W3C guidance on [colour cues](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) and [complex images](https://www.w3.org/WAI/tutorials/images/complex/). Machine checks cannot establish accessibility or learning outcomes.

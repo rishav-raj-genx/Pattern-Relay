@@ -1,0 +1,2663 @@
+{
+  "seed": 41,
+  "cases": {
+    "Crossing": {
+      "Z": [
+        25,
+        48,
+        66,
+        88,
+        97
+      ],
+      "B": [
+        85,
+        72,
+        59,
+        46,
+        33
+      ],
+      "L": [
+        10,
+        13,
+        16,
+        19,
+        20
+      ]
+    },
+    "Parallel": {
+      "R": [
+        61,
+        64,
+        68,
+        71,
+        75,
+        79,
+        83
+      ],
+      "A": [
+        72,
+        76,
+        79,
+        83,
+        86,
+        91,
+        94
+      ]
+    },
+    "Control": {
+      "J": [
+        92,
+        89,
+        87,
+        84
+      ],
+      "Y": [
+        51,
+        55,
+        60,
+        62
+      ],
+      "G": [
+        12,
+        16,
+        15,
+        18
+      ]
+    },
+    "Overlap": {
+      "V": [
+        52,
+        83,
+        65,
+        94
+      ],
+      "D": [
+        52,
+        83,
+        65,
+        94
+      ]
+    },
+    "Switchbacks": {
+      "N": [
+        4,
+        66,
+        9,
+        61,
+        11,
+        65,
+        6,
+        68,
+        9
+      ],
+      "C": [
+        32,
+        94,
+        37,
+        89,
+        39,
+        93,
+        34,
+        96,
+        37
+      ]
+    }
+  },
+  "plan": [
+    {
+      "x": 156,
+      "scale": 1.2,
+      "blur": 0.72,
+      "resize": 0.77,
+      "calibrate": false
+    },
+    {
+      "x": 207,
+      "scale": 1.4,
+      "blur": 0.55,
+      "resize": 0.91,
+      "calibrate": false
+    },
+    {
+      "x": 258,
+      "scale": 1.2,
+      "blur": 0.72,
+      "resize": 0.77,
+      "calibrate": false
+    },
+    {
+      "x": 309,
+      "scale": 1.4,
+      "blur": 0.55,
+      "resize": 0.91,
+      "calibrate": false
+    },
+    {
+      "x": 360,
+      "scale": 1.2,
+      "blur": 0.72,
+      "resize": 0.77,
+      "calibrate": false
+    },
+    {
+      "x": 411,
+      "scale": 1.4,
+      "blur": 0.55,
+      "resize": 0.91,
+      "calibrate": false
+    },
+    {
+      "x": 462,
+      "scale": 1.2,
+      "blur": 0.72,
+      "resize": 0.77,
+      "calibrate": false
+    },
+    {
+      "x": 513,
+      "scale": 1.4,
+      "blur": 0.55,
+      "resize": 0.91,
+      "calibrate": false
+    },
+    {
+      "x": 564,
+      "scale": 1.2,
+      "blur": 0.72,
+      "resize": 0.77,
+      "calibrate": false
+    },
+    {
+      "x": 615,
+      "scale": 1.4,
+      "blur": 0.55,
+      "resize": 0.91,
+      "calibrate": false
+    },
+    {
+      "x": 666,
+      "scale": 1.2,
+      "blur": 0.72,
+      "resize": 0.77,
+      "calibrate": false
+    }
+  ],
+  "results": [
+    {
+      "id": "Crossing",
+      "policy": "original",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 29,
+      "wrong": 0,
+      "abstained": 18,
+      "excluded": 4,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 207,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 258,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 309,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 360,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 411,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 462,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 513,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 564,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 615,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 666,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "L",
+          "prediction": "L"
+        }
+      ]
+    },
+    {
+      "id": "Crossing",
+      "policy": "palette",
+      "correct": 11,
+      "accepted": 11,
+      "eligible": 29,
+      "wrong": 0,
+      "abstained": 18,
+      "excluded": 4,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 207,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 258,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 309,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 360,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 411,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 462,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 513,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 564,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 615,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 666,
+          "truth": "Z",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "B",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "L",
+          "prediction": "L"
+        }
+      ]
+    },
+    {
+      "id": "Crossing",
+      "policy": "fixed",
+      "correct": 29,
+      "accepted": 29,
+      "eligible": 29,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 4,
+      "changed": 3,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4917,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 156,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 156,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 207,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 207,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 207,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 258,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 258,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 258,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 309,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 309,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 309,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 360,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 411,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 462,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 462,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 462,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 513,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 513,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 513,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 564,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 564,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 564,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 615,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 615,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 615,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 666,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 666,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 666,
+          "truth": "L",
+          "prediction": "L"
+        }
+      ]
+    },
+    {
+      "id": "Crossing",
+      "policy": "selective",
+      "correct": 29,
+      "accepted": 29,
+      "eligible": 29,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 4,
+      "changed": 1,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4328,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 156,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 156,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 207,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 207,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 207,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 258,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 258,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 258,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 309,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 309,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 309,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 360,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 411,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 462,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 462,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 462,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 513,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 513,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 513,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 564,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 564,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 564,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 615,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 615,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 615,
+          "truth": "L",
+          "prediction": "L"
+        },
+        {
+          "x": 666,
+          "truth": "Z",
+          "prediction": "Z"
+        },
+        {
+          "x": 666,
+          "truth": "B",
+          "prediction": "B"
+        },
+        {
+          "x": 666,
+          "truth": "L",
+          "prediction": "L"
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "original",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "A",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "palette",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "A",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "R",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "A",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "fixed",
+      "correct": 22,
+      "accepted": 22,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 2,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 4599,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 156,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 207,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 207,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 258,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 258,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 309,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 309,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 360,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 360,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 411,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 411,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 462,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 462,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 513,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 513,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 564,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 564,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 615,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 615,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 666,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 666,
+          "truth": "A",
+          "prediction": "A"
+        }
+      ]
+    },
+    {
+      "id": "Parallel",
+      "policy": "selective",
+      "correct": 22,
+      "accepted": 22,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 1,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 3968,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 156,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 207,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 207,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 258,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 258,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 309,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 309,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 360,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 360,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 411,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 411,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 462,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 462,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 513,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 513,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 564,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 564,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 615,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 615,
+          "truth": "A",
+          "prediction": "A"
+        },
+        {
+          "x": 666,
+          "truth": "R",
+          "prediction": "R"
+        },
+        {
+          "x": 666,
+          "truth": "A",
+          "prediction": "A"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "original",
+      "correct": 33,
+      "accepted": 33,
+      "eligible": 33,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 6222,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 156,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 156,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 207,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 207,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 207,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 258,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 258,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 258,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 309,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 309,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 309,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 360,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 360,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 360,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 411,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 411,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 411,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 462,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 462,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 462,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 513,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 513,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 513,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 564,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 564,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 564,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 615,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 615,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 615,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 666,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 666,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 666,
+          "truth": "G",
+          "prediction": "G"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "palette",
+      "correct": 33,
+      "accepted": 33,
+      "eligible": 33,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 6222,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 156,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 156,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 207,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 207,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 207,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 258,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 258,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 258,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 309,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 309,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 309,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 360,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 360,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 360,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 411,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 411,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 411,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 462,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 462,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 462,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 513,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 513,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 513,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 564,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 564,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 564,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 615,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 615,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 615,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 666,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 666,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 666,
+          "truth": "G",
+          "prediction": "G"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "fixed",
+      "correct": 33,
+      "accepted": 33,
+      "eligible": 33,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 3,
+      "falseChange": true,
+      "violation": null,
+      "pixels": 5615,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 156,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 156,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 207,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 207,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 207,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 258,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 258,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 258,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 309,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 309,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 309,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 360,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 360,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 360,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 411,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 411,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 411,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 462,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 462,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 462,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 513,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 513,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 513,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 564,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 564,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 564,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 615,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 615,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 615,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 666,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 666,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 666,
+          "truth": "G",
+          "prediction": "G"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "policy": "selective",
+      "correct": 33,
+      "accepted": 33,
+      "eligible": 33,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 6222,
+      "threshold": 1,
+      "review": false,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 156,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 156,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 207,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 207,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 207,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 258,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 258,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 258,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 309,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 309,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 309,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 360,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 360,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 360,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 411,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 411,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 411,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 462,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 462,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 462,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 513,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 513,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 513,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 564,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 564,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 564,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 615,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 615,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 615,
+          "truth": "G",
+          "prediction": "G"
+        },
+        {
+          "x": 666,
+          "truth": "J",
+          "prediction": "J"
+        },
+        {
+          "x": 666,
+          "truth": "Y",
+          "prediction": "Y"
+        },
+        {
+          "x": 666,
+          "truth": "G",
+          "prediction": "G"
+        }
+      ]
+    },
+    {
+      "id": "Overlap",
+      "policy": "original",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 0,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": null,
+      "rows": []
+    },
+    {
+      "id": "Overlap",
+      "policy": "palette",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 0,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": null,
+      "rows": []
+    },
+    {
+      "id": "Overlap",
+      "policy": "fixed",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 0,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 2,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": null,
+      "rows": []
+    },
+    {
+      "id": "Overlap",
+      "policy": "selective",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 0,
+      "wrong": 0,
+      "abstained": 0,
+      "excluded": 22,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 8,
+      "review": true,
+      "rows": []
+    },
+    {
+      "id": "Switchbacks",
+      "policy": "original",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "C",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Switchbacks",
+      "policy": "palette",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "C",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Switchbacks",
+      "policy": "fixed",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 2,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 10632,
+      "threshold": 5,
+      "review": null,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "C",
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "Switchbacks",
+      "policy": "selective",
+      "correct": 0,
+      "accepted": 0,
+      "eligible": 22,
+      "wrong": 0,
+      "abstained": 22,
+      "excluded": 0,
+      "changed": 0,
+      "falseChange": false,
+      "violation": null,
+      "pixels": 0,
+      "threshold": 1,
+      "review": true,
+      "rows": [
+        {
+          "x": 156,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 156,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 207,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 258,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 309,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 360,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 411,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 462,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 513,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 564,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 615,
+          "truth": "C",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "N",
+          "prediction": null
+        },
+        {
+          "x": 666,
+          "truth": "C",
+          "prediction": null
+        }
+      ]
+    }
+  ]
+}
