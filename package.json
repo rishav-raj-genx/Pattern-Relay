@@ -1,0 +1,14 @@
+{
+  "name": "pattern-relay",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.24.0",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "pnpm build && node scripts/serve.js",
+    "test": "pnpm build && node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}

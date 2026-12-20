@@ -1,0 +1,11 @@
+body { margin: 0; background: #e1e8e5; color: #112f35; font: 1.1rem/1.5 system-ui, sans-serif }
+main { max-width: 44rem; margin: 5vh auto; padding: 4vw; background: #fffdf6; box-shadow: 0 12px 36px #173a3320 }
+header, footer { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; border-top: 2px solid; padding-top: 1rem }
+header { justify-content: space-between; font-weight: 750 }
+span { font: .8rem monospace; text-transform: uppercase; letter-spacing: .12em }
+svg { display: block; width: 100%; margin-top: 3rem; stroke: #006a63; stroke-width: 5; fill: none }
+path + path { stroke: #bb4524 }
+h1 { font: bold clamp(2rem,8vw,5rem)/1 Georgia, serif; letter-spacing: -.045em; margin: .4em 0 }
+p { max-width: 36ch; margin-bottom: 3rem }
+canvas { width: 54px }
+a { color: #00615b; text-underline-offset: .25em }

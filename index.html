@@ -1,50 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Client-side HTML5 Canvas simulator for Protanopia, Deuteranopia, Tritanopia, and Achromatopsia color vision deficiency." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ccircle cx='24' cy='32' r='12' fill='%23ef4444'/%3E%3Ccircle cx='38' cy='24' r='10' fill='%2322c55e' fill-opacity='.85'/%3E%3Ccircle cx='38' cy='40' r='10' fill='%233b82f6' fill-opacity='.85'/%3E%3C/svg%3E" />
-  <title>Color Blindness Simulator</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pattern Relay</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/render/mark.js"></script>
 </head>
 <body>
-  <div class="app">
-    <h1>Color Blindness Simulator</h1>
-    <p>Upload an image or load the built-in test chart to compare the original with simulated color vision deficiency modes.</p>
-
-    <div class="action-row">
-      <label class="upload-btn" for="imageInput">
-        <input type="file" id="imageInput" name="imageInput" accept="image/*" />
-        Upload Image
-      </label>
-      <button type="button" id="sampleBtn" class="action-btn">Load Sample Chart</button>
-      <button type="button" id="downloadBtn" class="action-btn secondary" disabled>Download Simulated PNG</button>
-    </div>
-
-    <div class="mode-buttons">
-      <button type="button" class="mode-btn active" data-mode="original">Original</button>
-      <button type="button" class="mode-btn" data-mode="protanopia">Protanopia</button>
-      <button type="button" class="mode-btn" data-mode="deuteranopia">Deuteranopia</button>
-      <button type="button" class="mode-btn" data-mode="tritanopia">Tritanopia</button>
-      <button type="button" class="mode-btn" data-mode="achromatopsia">Achromatopsia</button>
-    </div>
-
-    <div class="preview-grid">
-      <div class="preview-card">
-        <h2>Original</h2>
-        <canvas id="originalCanvas"></canvas>
-      </div>
-
-      <div class="preview-card">
-        <h2 id="simTitle">Simulated: Original</h2>
-        <canvas id="simCanvas"></canvas>
-      </div>
-    </div>
-
-    <p id="status">Select an image or click "Load Sample Chart" to begin.</p>
-  </div>
-
-  <script src="script.js"></script>
+  <main>
+    <header>Pattern Relay <span>Print lab &nbsp; / &nbsp; 01</span></header>
+    <svg viewBox="0 0 600 124" aria-hidden="true">
+      <path d="M0 105 L160 64 L250 83 L420 16 L600 42"/>
+      <path stroke-dasharray="14 8" d="M0 35 L160 88 L250 44 L420 97 L600 12"/>
+    </svg>
+    <h1>Two answer keys.<br>One photocopy.</h1>
+    <p>When colour disappears, can students still tell which line is which?</p>
+    <footer>
+      <canvas width="108" height="40" aria-hidden="true"></canvas>
+      <a href="./simulator/" target="_blank" rel="noopener">Open the original colour simulator ↗</a>
+    </footer>
+  </main>
 </body>
 </html>
